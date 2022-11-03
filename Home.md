@@ -32,7 +32,7 @@ To the task at hand, here's lab #2.<br></br>
          <li><a href = "mailto:kimmynav01@gmail.com"> Business Email</a></li><br></br>
          
 
-         <li><a href = "https://github.com/kimmynav1030/BIMD-233/wiki/_new" > Back to Top </a></li><br></br>
+         <li><a href = "https://github.com/kimmynav1030/BIMD-233.wiki.git" > Back to Top </a></li><br></br>
         
      </ol></ul>
   
