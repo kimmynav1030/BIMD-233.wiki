@@ -2,7 +2,7 @@ Welcome to the BIMD-233 wiki!
 
 <a href = "https://github.com/kimmynav1030/BIMD-233/wiki/_new" > Lab 2 Source Code </a>
 
-https://github.com/kimmynav1030
+https://github.com/kimmynav1030 <br></br>
 Name: Kimmy Navarro<br></br>
 Date: October 24, 2022<br></br>
 Class: B IMD 233 A<br></br>
@@ -30,8 +30,6 @@ To the task at hand, here's lab #2.<br></br>
          <li><a href = "https://github.com/kimmynav1030" > Home: UW </a></li>
          <li><a href = "mailto:kimmynav@uw.edu" > School Email</a></li><br></br>
          <li><a href = "mailto:kimmynav01@gmail.com"> Business Email</a></li><br></br>
-         
-
          <li><a href = "https://github.com/kimmynav1030/BIMD-233.wiki.git" > Back to Top </a></li><br></br>
         
      </ol></ul>
